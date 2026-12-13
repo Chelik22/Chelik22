@@ -19,4 +19,4 @@ Rust · C++ · Python · Lua · JavaScript
 
 #### 📫 Find me
 
-[X / Twitter](https://x.com/Pubg44350491)
+[X / Twitter](https://x.com/chelik22x)
